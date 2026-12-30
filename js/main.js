@@ -18,7 +18,7 @@ if (registerForm) {
         const message = document.getElementById("registerMessage");
 
         try {
-            const response = await fetch("https://campus-connect-h5jm.vercel.app/api/auth/register", {
+            const response = await fetch("https://campus-connect-wine-two.vercel.app/api/auth/register", {
     method: "POST",
     headers: {
         "Content-Type": "application/json"

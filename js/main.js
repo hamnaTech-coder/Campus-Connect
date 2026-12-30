@@ -18,11 +18,11 @@ if (registerForm) {
         const message = document.getElementById("registerMessage");
 
         try {
-            const response = await fetch("https://campus-connect-h5jm.vercel.app", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
+            const response = await fetch("https://campus-connect-h5jm.vercel.app/api/auth/register", {
+    method: "POST",
+    headers: {
+        "Content-Type": "application/json"
+    },
                 body: JSON.stringify({
                     fullName,
                     email,

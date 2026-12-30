@@ -18,7 +18,7 @@ if (registerForm) {
         const message = document.getElementById("registerMessage");
 
         try {
-            const response = await fetch("http://localhost:5000/api/auth/register", {
+            const response = await fetch("https://campus-connect-h5jm.vercel.app", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"

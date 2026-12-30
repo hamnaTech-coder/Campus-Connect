@@ -63,7 +63,7 @@ if (loginForm) {
         const message = document.getElementById("loginMessage");
 
         try {
-            const response = await fetch("http://localhost:5000/api/auth/login", {
+            const response = await fetch("https://campus-connect-h5jm.vercel.app/api/auth/login", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
@@ -106,7 +106,7 @@ if (welcomeName) {
     if (!token) {
         window.location.href = "login.html";
     } else {
-        fetch("http://localhost:5000/api/auth/me", {
+        fetch("https://campus-connect-h5jm.vercel.app/api/auth/me", {
             method: "GET",
             headers: {
                 "Authorization": `Bearer ${token}`
